@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "ronda-mobile",
+    "slug": "ronda-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#eef2f7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "A camera e usada para ler o QR do posto e registrar o ponto operacional do vigilante.",
+        "NSLocationWhenInUseUsageDescription": "A localizacao e usada para rastrear a viatura e mostrar o vigilante em ronda em tempo real.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "A localizacao em segundo plano permite manter a telemetria da ronda mesmo quando o app nao esta aberto.",
+        "UIBackgroundModes": [
+          "location",
+          "location"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.kadu1982.rondamobile"
+    },
+    "android": {
+    "adaptiveIcon": {
+      "backgroundColor": "#eef2f7",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ],
+      "package": "com.kadu1982.rondamobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0c5b7691-d71d-4460-9d00-293215d625dd"
+      }
+    }
+  }
+}
